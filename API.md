@@ -50,7 +50,7 @@ $('.parentJpro')._on(options, '.jpro');
 ```
 $('.jpro')._animation(options);
 ```
-### _unOrien(orirenOptions, isLazy)「非绑定非激进，位移」
+### _unOrien(orirenOptions, isLazy)「非绑定非正常，位移」
 ```
 $('.jpro')._unOrien({
 	right: 100,
@@ -63,7 +63,7 @@ $('.jpro')._unOrien({
 |isLazy	|懒加载|false|boo|
 
 
-### _orien(orirenOptions, isLazy)「非绑定激进，位移」
+### _orien(orirenOptions, isLazy)「非绑定正常，位移」
 ```
 $('.jpro')._orien({
 	right: 100,
